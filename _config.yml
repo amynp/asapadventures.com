@@ -196,3 +196,7 @@ collections:
   blog-2026-south-pacific-cruise:
     output: true
     permalink: /travelblog/2026southpacificcruise/:path/
+
+  blog-2026-hongkong-japan:
+    output: true
+    permalink: /travelblog/2026hongkongjapan/:path/
