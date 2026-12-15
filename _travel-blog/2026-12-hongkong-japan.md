@@ -1,6 +1,6 @@
 ---
 layout: front-page-template
-bannerImage: /http://photos-2.asapadventures.com/blogs/2023philippinesjapan/2024-01-01/PXL_20240101_033533360.jpg_compressed.JPEG
+bannerImage: http://photos-2.asapadventures.com/blogs/2023philippinesjapan/2024-01-01/PXL_20240101_033533360.jpg_compressed.JPEG
 title: Hong Kong and Japan 2026/2027
 subHeading: Our first group trip in a while. 
 skipfeed: true
